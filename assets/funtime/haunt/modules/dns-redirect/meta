@@ -1,0 +1,4 @@
+NAME="dns-redirect"
+DESC="Resolve every domain to a local 302 -> target (HTTPS via local CA)"
+CHAOS=5
+TYPE="service"

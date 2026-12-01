@@ -1,0 +1,4 @@
+NAME="zsh-gate"
+DESC="chaos engine: 1/250 per shell + 1/400 per command fires a random game/effect"
+CHAOS=3
+TYPE="hook"

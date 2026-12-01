@@ -1,0 +1,4 @@
+NAME="poltergeist"
+DESC="background GUI haunting (wallpaper/notify/popup/sound) on a random timer, no terminal needed"
+CHAOS=4
+TYPE="hook"
